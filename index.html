@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Riddhiman · Digital Atelier</title>
+    <meta name="theme-color" content="#111111" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__copy">
+        <p class="kicker">PROJECT RIDDHIMAN</p>
+        <h1>Digital Atelier</h1>
+        <p class="lede">
+          A cinematic, AI-native wardrobe studio designed like an editorial fashion spread.
+        </p>
+        <button id="startScan" class="cta">Start First Scan</button>
+      </div>
+      <div class="hero__badge">Web-APK Ready</div>
+    </header>
+
+    <main>
+      <section class="rack" aria-label="Infinite wardrobe rack">
+        <h2>Infinite Grid / 3D Rack</h2>
+        <div class="rack-grid" id="rackGrid"></div>
+
+        <div class="ghost-tutorial" id="ghostTutorial">
+          <article>
+            <h3>Flash-LiDAR Deep Scan</h3>
+            <p>Sync flash pulse with shutter to map micro texture and pattern normals.</p>
+          </article>
+          <article>
+            <h3>Triple-Path OTD</h3>
+            <p>Simple / Fashionable / Start modes with confidence-driven styling logic.</p>
+          </article>
+          <article>
+            <h3>Headless Checkout</h3>
+            <p>Auto-source missing pieces and add pending items into your wardrobe graph.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel-grid">
+        <article class="panel">
+          <h2>Multi-Input Ingestion Engine</h2>
+          <div class="tabs" role="tablist" aria-label="Ingestion paths">
+            <button class="tab is-active" data-tab="scan">Deep Scan</button>
+            <button class="tab" data-tab="sync">Web-Sync</button>
+            <button class="tab" data-tab="manual">Manual Build</button>
+          </div>
+          <div class="tab-panels">
+            <div class="tab-panel is-active" id="scan">
+              <p><strong>Android Native Pipeline:</strong> flash + shutter, SAM segmentation, texture vector extraction.</p>
+              <ul>
+                <li>Flash synchronization profile</li>
+                <li>Pixel-normal map capture</li>
+                <li>Instant background removal (SAM)</li>
+              </ul>
+            </div>
+            <div class="tab-panel" id="sync">
+              <p><strong>Headless Web-Sync:</strong> paste Myntra/Amazon links or upload order screenshot metadata.</p>
+              <form id="syncForm" class="inline-form">
+                <input type="url" placeholder="https://..." id="syncUrl" required />
+                <button>Fetch Item</button>
+              </form>
+              <p id="syncFeedback" class="feedback"></p>
+            </div>
+            <div class="tab-panel" id="manual">
+              <p><strong>Generative Reconstructor:</strong> generate a visual twin for catalog completion.</p>
+              <form id="manualForm" class="stack-form">
+                <label>Category<select id="category"><option>Upper</option><option>Lower</option><option>Inner</option><option>Accessory</option></select></label>
+                <label>Fit<select id="fit"><option>Tailored</option><option>Relaxed</option><option>Oversized</option></select></label>
+                <label>Fabric<select id="fabric"><option>Silk</option><option>Cotton</option><option>Khadi</option><option>Linen</option></select></label>
+                <label>Color / Pattern<input id="pattern" placeholder="Ivory pinstripe" required /></label>
+                <button>Generate Visual Twin</button>
+              </form>
+              <p id="manualFeedback" class="feedback"></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <h2>OTD Designer Formula</h2>
+          <div class="otd-levels" id="otdLevels"></div>
+          <h3>Web-Verified Street Style</h3>
+          <ol id="trendProof"></ol>
+        </article>
+
+        <article class="panel">
+          <h2>Ayu-Sync + Hygiene Loop</h2>
+          <div class="status-grid">
+            <div><span>Location</span><strong>Howrah</strong></div>
+            <div><span>Weather Hook</span><strong>OpenWeatherMap</strong></div>
+            <div><span>Dosha Rule</span><strong>Linen Priority in Heat</strong></div>
+            <div><span>Garment State</span><strong>Clean → In-Use → Dirty</strong></div>
+          </div>
+          <p>
+            Policy: office wear auto-transitions to Dirty after geofence checkout; innerwear enforces strict 1-wear cycle.
+          </p>
+        </article>
+
+        <article class="panel">
+          <h2>Missing Piece Commerce</h2>
+          <div class="missing-card" id="missingCard">
+            <p class="chip">Gap Detected</p>
+            <h3>Structural Teal Jacket</h3>
+            <p>Required for Level 3 “Start” look. Marketplace price model synced.</p>
+            <button id="buyNow">Buy Now (Headless Checkout)</button>
+          </div>
+          <p id="buyFeedback" class="feedback"></p>
+        </article>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
