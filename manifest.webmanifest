@@ -1,0 +1,10 @@
+{
+  "name": "Riddhiman Digital Atelier",
+  "short_name": "Atelier",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#111111",
+  "description": "AI Wardrobe Web-APK with cinematic editorial UX.",
+  "icons": []
+}
